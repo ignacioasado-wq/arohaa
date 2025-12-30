@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <meta name="description" content="Una experiencia especial para el año nuevo 2025">
+    <meta name="theme-color" content="#1a1a2e">
+    <title>Feliz Año Nuevo 2025 ✨</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&family=Dancing+Script:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-spinner"></div>
+            <p class="loader-text">Preparando algo especial...</p>
+        </div>
+    </div>
+
+    <!-- Cursor personalizado -->
+    <div class="custom-cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <!-- Partículas de fondo optimizadas -->
+    <canvas class="particles-canvas" id="particlesCanvas"></canvas>
+    
+    <!-- Fuegos artificiales -->
+    <div class="fireworks" id="fireworks"></div>
+
+    <!-- Gradiente animado de fondo -->
+    <div class="animated-gradient"></div>
+
+    <!-- Indicador de progreso mejorado -->
+    <div class="progress-indicator">
+        <div class="progress-bar-indicator" id="progressBar">
+            <div class="progress-shine"></div>
+        </div>
+    </div>
+
+    <!-- Botón de scroll suave -->
+    <button class="scroll-hint" id="scrollHint" aria-label="Deslizar">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 5v14M5 12l7 7 7-7"/>
+        </svg>
+    </button>
+
+    <!-- Sección 1: Intro de Año Nuevo -->
+    <section class="screen screen-1 active" id="screen1" data-screen="1">
+        <div class="container">
+            <div class="countdown" id="countdown">
+                <div class="countdown-number-wrapper">
+                    <div class="countdown-number" id="countdownNumber">3</div>
+                    <div class="countdown-glow"></div>
+                </div>
+                <div class="countdown-label">¡Feliz Año Nuevo!</div>
+            </div>
+            
+            <div class="main-message hidden" id="mainMessage">
+                <div class="title-wrapper">
+                    <h1 class="glow" data-text="¡Feliz 2025!">¡Feliz 2025!</h1>
+                    <div class="title-decoration"></div>
+                </div>
+                <p class="subtitle">Que este nuevo año esté lleno de momentos increíbles y sorpresas especiales</p>
+                <button class="btn-continue" id="btnContinue1">
+                    <span>Continuar</span>
+                    <svg class="btn-arrow" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M7 3L14 10L7 17" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección 2: Felicitación Personalizada -->
+    <section class="screen screen-2" id="screen2" data-screen="2">
+        <div class="container">
+            <div class="card-animation">
+                <div class="card-inner">
+                    <div class="confetti-burst"></div>
+                    <div class="card-corner-decoration"></div>
+                    <h2 class="card-title">Para ti en este nuevo año...</h2>
+                    <div class="divider"></div>
+                    <p class="card-text">
+                        Quería hacer algo especial para celebrar contigo. 
+                        Este 2025 quiero que sepas lo importante que eres para mí y lo mucho que significas.
+                    </p>
+                    <div class="photo-preview">
+                        <div class="photo-frame">
+                            <img src="../miamoor1.jpg" alt="Nosotros" class="preview-img" loading="lazy">
+                            <div class="photo-overlay"></div>
+                        </div>
+                    </div>
+                    <button class="btn-continue" id="btnContinue2">
+                        <span>Seguir leyendo</span>
+                        <svg class="btn-arrow" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M7 3L14 10L7 17" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección 3: Nuestra Historia -->
+    <section class="screen screen-3" id="screen3" data-screen="3">
+        <div class="container">
+            <div class="story-container">
+                <div class="section-header">
+                    <h2 class="section-title">Nuestra Historia</h2>
+                    <div class="section-subtitle">El camino que nos ha traído hasta aquí</div>
+                </div>
+                
+                <div class="timeline">
+                    <div class="timeline-line"></div>
+                    <div class="timeline-item">
+                        <div class="timeline-icon-wrapper">
+                            <div class="timeline-icon">💫</div>
+                            <div class="timeline-ripple"></div>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">El comienzo</div>
+                            <h3>El día que te conocí</h3>
+                            <p>Recuerdo ese momento como si fuera ayer. Algo en ti me llamó la atención desde el primer instante. Tu sonrisa, tu forma de ser, todo en ti tenía algo especial que no pude ignorar. Fue como si el tiempo se detuviera por un segundo.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-icon-wrapper">
+                            <div class="timeline-icon">❤️</div>
+                            <div class="timeline-ripple"></div>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">La conexión</div>
+                            <h3>Cuando empezamos a hablar</h3>
+                            <p>Cada conversación contigo era diferente. Te reías de mis chistes malos, compartíamos nuestras locuras y sentía que el tiempo volaba cuando estábamos juntos. Fue entonces cuando supe que había algo más, algo que valía la pena explorar.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-icon-wrapper">
+                            <div class="timeline-icon">✨</div>
+                            <div class="timeline-ripple"></div>
+                        </div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">Ahora</div>
+                            <h3>Y así nos enamoramos</h3>
+                            <p>Sin darnos cuenta, cada mensaje, cada risa, cada momento compartido fue construyendo algo hermoso. Me di cuenta de que pensar en ti me hacía sonreír, y que tu felicidad se convirtió en la mía. Eso es amor verdadero.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="photo-gallery">
+                    <div class="gallery-item">
+                        <img src="../miamoor2.jpg" alt="Momentos juntos" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-icon">✨</div>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="../miamoor3.jpg" alt="Momentos juntos" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-icon">💕</div>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="../miamoor4.jpg" alt="Momentos juntos" class="gallery-img" loading="lazy">
+                        <div class="gallery-overlay">
+                            <div class="gallery-icon">🌟</div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="btn-continue" id="btnContinue3">
+                    <span>Continuar</span>
+                    <svg class="btn-arrow" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M7 3L14 10L7 17" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección 4: El Pedido -->
+    <section class="screen screen-4" id="screen4" data-screen="4">
+        <div class="container">
+            <div class="surprise-container">
+                <div class="sparkle-effect"></div>
+                <div class="sparkle-effect sparkle-2"></div>
+                <div class="sparkle-effect sparkle-3"></div>
+                
+                <h2 class="surprise-title">Y ahora...</h2>
+                
+                <div class="message-box">
+                    <p class="big-text">
+                        Este año nuevo quiero empezarlo de la mejor manera posible:
+                    </p>
+                    <div class="question-box">
+                        <div class="question-glow"></div>
+                        <h1 class="question" data-text="¿Quieres salir conmigo?">¿Quieres salir conmigo?</h1>
+                        <div class="question-divider"></div>
+                        <p class="question-subtitle">Me encantaría comenzar el 2025 a tu lado, creando nuevos recuerdos juntos y viviendo cada momento como si fuera único.</p>
+                    </div>
+                </div>
+
+                <div class="final-gallery">
+                    <div class="final-gallery-item">
+                        <img src="../miamoor5.jpg" alt="Tú y yo" class="final-img" loading="lazy">
+                        <div class="final-img-overlay"></div>
+                    </div>
+                    <div class="final-gallery-item">
+                        <img src="../miammoor6.jpg" alt="Tú y yo" class="final-img" loading="lazy">
+                        <div class="final-img-overlay"></div>
+                    </div>
+                </div>
+
+                <div class="response-buttons">
+                    <button class="btn-yes" id="btnYes">
+                        <span>¡Sí!</span>
+                        <span class="btn-emoji">❤️</span>
+                    </button>
+                    <button class="btn-maybe" id="btnMaybe">
+                        <span>Déjame pensarlo</span>
+                        <span class="btn-emoji">😊</span>
+                    </button>
+                </div>
+
+                <div class="hidden" id="responseMessage">
+                    <p class="response-text"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Final: Respuesta -->
+    <section class="screen screen-5 hidden" id="screen5" data-screen="5">
+        <div class="container">
+            <div class="celebration">
+                <div class="celebration-content">
+                    <div class="celebration-icon">🎉</div>
+                    <h1 class="celebration-title" id="celebrationTitle"></h1>
+                    <div class="celebration-divider"></div>
+                    <p class="celebration-text" id="celebrationText"></p>
+                    <div class="photo-montage">
+                        <div class="montage-item">
+                            <img src="../miamoor1.jpg" alt="Nosotros" class="montage-img" loading="lazy">
+                        </div>
+                        <div class="montage-item">
+                            <img src="../miamoor2.jpg" alt="Nosotros" class="montage-img" loading="lazy">
+                        </div>
+                        <div class="montage-item">
+                            <img src="../miamoor3.jpg" alt="Nosotros" class="montage-img" loading="lazy">
+                        </div>
+                        <div class="montage-item">
+                            <img src="../miamoor4.jpg" alt="Nosotros" class="montage-img" loading="lazy">
+                        </div>
+                        <div class="montage-item">
+                            <img src="../miamoor5.jpg" alt="Nosotros" class="montage-img" loading="lazy">
+                        </div>
+                        <div class="montage-item">
+                            <img src="../miammoor6.jpg" alt="Nosotros" class="montage-img" loading="lazy">
+                        </div>
+                    </div>
+                    <button class="btn-back" id="btnBack">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M13 3L6 10L13 17" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                        <span>Volver atrás</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
